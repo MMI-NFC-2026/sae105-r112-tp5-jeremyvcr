@@ -6,11 +6,10 @@ img[data-full-img] {
 }
 
 #lightbox {
-  border: none;
-  padding: 0;
-  background: transparent;
-  max-width: 90vw;
-  max-height: 90vh;
+  border: 2px solid darkblue;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: white;
 }
 
 #lightbox[open] {
@@ -24,7 +23,7 @@ img[data-full-img] {
 }
 
 dialog#lightbox::backdrop {
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: #b59576;
   animation: fade 3s;
 }
 
@@ -36,8 +35,7 @@ dialog#lightbox::backdrop {
 
 #lightbox img {
   display: block;
-  max-width: 85vw;
-  max-height: 85vh;
-  object-fit: contain;
+  max-width: 70vw;
+  max-height: 70vh;
   cursor: pointer;
 }
